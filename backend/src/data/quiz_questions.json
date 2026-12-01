@@ -1,0 +1,12 @@
+[
+{"question":"Which nutrient is the main source of quick energy for the body?","options":["Protein","Carbohydrates","Iron","Calcium"],"correctIndex":1,"explanation":"Carbohydrates are the body's main quick energy source.","category":"Nutrition","difficulty":"easy"},
+{"question":"Which vitamin is mainly made in skin when exposed to sunlight?","options":["Vitamin A","Vitamin C","Vitamin D","Vitamin B12"],"correctIndex":2,"explanation":"The skin produces vitamin D with ultraviolet light from sunlight.","category":"Human Body","difficulty":"easy"},
+{"question":"What is the best way to prevent many food and cough infections?","options":["Handwashing","Skipping sleep","Sharing utensils","Avoiding water"],"correctIndex":0,"explanation":"Handwashing removes germs that can spread by touch.","category":"Hygiene and Prevention","difficulty":"easy"},
+{"question":"Which organ pumps blood around the body?","options":["Lungs","Heart","Kidneys","Stomach"],"correctIndex":1,"explanation":"The heart pumps blood through the circulatory system.","category":"Human Body","difficulty":"easy"},
+{"question":"What process do plants use to make food from sunlight?","options":["Respiration","Digestion","Photosynthesis","Fermentation"],"correctIndex":2,"explanation":"Photosynthesis uses sunlight, water and carbon dioxide.","category":"Nature","difficulty":"easy"},
+{"question":"Which gas do humans need from the air to breathe?","options":["Nitrogen","Oxygen","Helium","Hydrogen"],"correctIndex":1,"explanation":"Cells use oxygen for aerobic energy production.","category":"Human Body","difficulty":"easy"},
+{"question":"What is H2O commonly called?","options":["Salt","Water","Oxygen","Hydrogen"],"correctIndex":1,"explanation":"H2O is the chemical formula for water.","category":"Chemistry","difficulty":"easy"},
+{"question":"Which force pulls objects toward Earth?","options":["Magnetism","Gravity","Friction","Electricity"],"correctIndex":1,"explanation":"Gravity attracts masses toward one another.","category":"Physics","difficulty":"easy"},
+{"question":"How many bones are usually in an adult human skeleton?","options":["206","150","300","186"],"correctIndex":0,"explanation":"Most adults have 206 bones.","category":"Human Body","difficulty":"medium"},
+{"question":"Which planet is closest to the Sun?","options":["Venus","Mars","Mercury","Earth"],"correctIndex":2,"explanation":"Mercury is the closest planet to the Sun.","category":"Space","difficulty":"easy"}
+]
